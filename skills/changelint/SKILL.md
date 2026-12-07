@@ -1,6 +1,6 @@
 ---
 name: changelint
-description: Install changelint in a repository and use it to deliver changes: set up the CLI and its API key, describe the repository in changelint.config.ts, and act on the rules a check returns until none are left. Use when asked to install, set up or run changelint, to get a repository passing its checks, or to commit, push, open a pull request for or ship a change in a repository that has a changelint.config.ts.
+description: "Install changelint in a repository and use it to deliver changes: set up the CLI and its API key, describe the repository in changelint.config.ts, and act on the rules a check returns until none are left. Use when asked to install, set up or run changelint, to get a repository passing its checks, or to commit, push, open a pull request for or ship a change in a repository that has a changelint.config.ts."
 ---
 
 # changelint

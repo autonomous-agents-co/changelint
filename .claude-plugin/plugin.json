@@ -1,0 +1,11 @@
+{
+  "name": "changelint",
+  "description": "Install changelint in a repository and use it to deliver changes: one reviewable, passing commit per branch, checked by rules before it is pushed.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Autonomous Agents Company",
+    "url": "https://www.changelint.dev"
+  },
+  "homepage": "https://www.changelint.dev",
+  "repository": "https://github.com/autonomous-agents-co/changelint"
+}

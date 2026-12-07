@@ -7,5 +7,6 @@
     "url": "https://www.changelint.dev"
   },
   "homepage": "https://www.changelint.dev",
-  "repository": "https://github.com/autonomous-agents-co/changelint"
+  "repository": "https://github.com/autonomous-agents-co/changelint",
+  "license": "MIT"
 }

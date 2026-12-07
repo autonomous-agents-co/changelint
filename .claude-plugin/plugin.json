@@ -10,5 +10,6 @@
   "repository": "https://github.com/autonomous-agents-co/changelint",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://www.changelint.dev/docs"
+  "documentationUrl": "https://www.changelint.dev/docs",
+  "privacyPolicyUrl": "https://www.changelint.dev/privacy"
 }

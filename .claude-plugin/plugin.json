@@ -8,5 +8,7 @@
   },
   "homepage": "https://www.changelint.dev",
   "repository": "https://github.com/autonomous-agents-co/changelint",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.changelint.dev/docs"
 }
